@@ -1,0 +1,1361 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shefa Academy</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="homePage">
+
+    <section class="hero">
+      <div class="slideshow">
+        <div class="slide"></div>
+        <div class="slide"></div>
+      </div>
+
+      <div class="slideshow-arrows">
+        <button class="prev-arrow">&#10094;</button>
+        <button class="next-arrow">&#10095;</button>
+      </div>
+
+      <div class="overlay"></div>
+      <header class="header">
+        <div class="logo">
+          <img
+            src="images/logos/shefa-logo.png" alt="Shefa Academy Logo"
+          />
+          <div class="logo-text">
+            <span>SHEFA</span>
+            <small>ACADEMY</small>
+          </div>
+        </div>
+
+        <button class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <div class="hero-content">
+        <div class="hero-line"></div>
+        <h1>Inspiring Limitless Possibilities</h1>
+        <h2>Nurturing Global Minds</h2>
+        <button class="about-button">More About Us</button>
+      </div>
+    </section>
+
+
+<!-- MENU OVERLAY -->
+
+
+    <section class="about-section">
+      <div class="about-container">
+        <div class="about-content">
+          <span class="about-subtitle"> GET TO KNOW US</span>
+
+          <h2>We are Shefa Academy</h2>
+
+          <p>
+            Shefa Academy is a learning community dedicated to nurturing young
+            minds and helping every learner discover their full potential. We
+            believe that every child deserves an education that inspires
+            confidence, encourages curiosity and creates a strong foundation for
+            lifelong success.
+          </p>
+
+          <p>
+            Through our Cambridge IGCSE curriculum, we provide a learning
+            experience that challenges students to think independently, explore
+            new ideas and develop a deeper understanding of the world around
+            them. We strive to make learning meaningful, engaging and relevant
+            to the opportunities of tomorrow.
+          </p>
+
+          <p>
+            We recognise that every learner is unique. That is why we value
+            individual growth, creativity and personal development alongside
+            academic achievement. We encourage our students to build confidence,
+            develop their talents, embrace new challenges and treat others with
+            respect.
+          </p>
+
+          <p>
+            At Shefa Academy, our vision goes beyond preparing students for
+            examinations. We aim to shape responsible, capable and compassionate
+            individuals equipped with the knowledge, values and skills to make a
+            positive contribution to their communities and the wider world.
+          </p>
+
+          <a href="#" class="about-link"> Discover More &rsaquo;</a>
+        </div>
+
+        <div class="about-image">
+          <img
+            src="images/students/students-learning.jpg"
+            alt="Shefa Academy Students Learning"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="learning-stages">
+      <div class="learning-stages-container">
+        <!-- Early Years Card -->
+       <a href="#" class="learning-card" onclick="showOurSchools(); document.querySelector('.school-button[data-school=&quot;early-school&quot;]').click(); return false;">
+          <img
+            src="images/students/student-card-1-Early-Years.jpg"
+          />
+
+          <div class="learning-card-overlay">
+            <h2>Early Years</h2>
+          </div>
+        </a>
+
+        <!-- Prep Card -->
+       <a href="#" class="learning-card" onclick="showOurSchools(); document.querySelector('.school-button[data-school=&quot;prep-school&quot;]').click(); return false;">
+          <img
+            src="images/students/student-card-2-prep.jpg"
+          />
+
+          <div class="learning-card-overlay">
+            <h2>Prep</h2>
+          </div>
+        </a>
+
+        <!-- High School Card -->
+       <a href="#" class="learning-card" onclick="showOurSchools(); document.querySelector('.school-button[data-school=&quot;high-school&quot;]').click(); return false;">
+          <img
+            src="images/students/student-card-3-high-school.jpg"
+          />
+
+          <div class="learning-card-overlay">
+            <h2>High School</h2>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-photo"></div>
+      <img
+        class="quote-background"
+        src="images/students/student-quote-section.jpg"
+        alt="shefa academy student"
+      />
+
+      <div class="quote-overlay"></div>
+
+      <div class="quote-content">
+        <div class="quote-mark">&ldquo;</div>
+
+        <p>
+          Every child has the potential to achieve greatness. Our responsibility
+          is to nurture that potential, inspire curiosity and create
+          opportunities for every learner to thrive.
+        </p>
+
+        <h3>SHEFA ACADEMY</h3>
+        <span>INSPIRING MINDS. SHAPING FUTURES.</span>
+      </div>
+    </section>
+
+    <section class="activities-section">
+      <div class="activities-content">
+        <span class="activities-label">BEYOND THE CLASSROOM</span>
+        <h2>CO-CURRICULAR ACTIVITIES</h2>
+
+        <p>
+          At Shefa Academy, we believe that education extends far beyond the
+          four walls of a classroom. Every learner has unique abilities,
+          interests and talents waiting to be discovered, nurtured and
+          developed.
+        </p>
+
+        <p>
+          Our co-curricular programme provides students with opportunities to
+          explore their passions, express their creativity and develop valuable
+          life skills. Through sports, music, arts, clubs and other enriching
+          activities, students are encouraged to participate, collaborate and
+          challenge themselves.
+        </p>
+
+        <p>
+          These experiences help build confidence, discipline, leadership,
+          teamwork and a strong sense of responsibility. They also allow
+          learners to discover new interests, form meaningful friendships and
+          develop the courage to pursue their ambitions.
+        </p>
+
+        <p>
+          At Shefa Academy, we don't just prepare students for academic success;
+          we help shape confident, creative and well-rounded individuals ready
+          to make a positive difference in the world.
+        </p>
+
+        <a href="#" class="activities-link">READ MORE</a>
+      </div>
+
+      <div class="activities-image">
+        <img
+          src="images/activities/student-co-curricular-section.jpg"
+          alt="Shefa Academy student participating in co-curricular activities"
+        />
+      </div>
+    </section>
+
+    <section class="learning-beyond">
+      <div class="learning-beyond-heading">
+        <h2>Learning Beyond boundaries</h2>
+        <p>
+          Discover the academic journey, inspiring spaces and opportunities that
+          make life at Shefa Academy special.
+        </p>
+      </div>
+
+      <div class="experience-panels">
+        <!-- Academia -->
+        <div class="experience-card academia-card">
+          <div class="experience-text">
+            <h3>ACADEMIA</h3>
+            <p>
+              Discover a learning environment that inspires curiosity and
+              academic excellence.
+            </p>
+            <a href="#">EXPLORE ACADEMIA &rsaquo;</a>
+          </div>
+        </div>
+
+        <!-- Our Facilities -->
+        <div class="experience-card facilities-card">
+          <div class="experience-text">
+            <h3>OUR FACILITIES</h3>
+            <p>
+              Explore the spaces and resources that enrich every learner's
+              experience.
+            </p>
+            <a href="#">EXPLORE OUR FACILITIES &rsaquo;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    </div>
+
+<!-- TERM DATES PAGE -->
+<div class="term-dates-page" id="termDatesPage">
+
+    <!-- HERO -->
+    <section class="term-dates-hero">
+
+        <div class="term-dates-overlay"></div>
+
+        <!-- HEADER -->
+        <header class="header term-dates-header">
+
+            <div class="logo">
+                <img src="images/logos/shefa-logo.png" alt="Shefa Academy">
+
+                <div class="logo-text">
+                    <span>SHEFA</span>
+                    <small>ACADEMY</small>
+                </div>
+            </div>
+
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </header>
+
+    </section>
+
+    <!-- TERM DATES CONTENT -->
+    <section class="term-dates-content">
+
+        <div class="term-dates-container">
+
+            <!-- PAGE HEADING -->
+            <div class="term-dates-heading">
+
+                <h1>Term Dates</h1>
+
+                <h2>All Shefa Academy Campuses</h2>
+
+            </div>
+
+            <!-- THREE TERMS -->
+            <div class="terms-grid">
+
+                <!-- TERM 1 -->
+                <div class="term-card">
+
+                    <div class="term-crest">
+                        <img src="images/logos/shefa-logo.png" alt="Shefa Academy">
+                    </div>
+
+                    <div class="term-number">
+                        <span>1</span>
+                    </div>
+
+                    <h3>Term 1</h3>
+
+                    <div class="term-information">
+
+                        <p>Reporting day for start of term</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                        <p>Half Term Break Begins</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                        <p>Closing Day</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                    </div>
+
+                </div>
+
+                <!-- TERM 2 -->
+                <div class="term-card">
+
+                    <div class="term-crest">
+                        <img src="images/logos/shefa-logo.png" alt="Shefa Academy">
+                    </div>
+
+                    <div class="term-number">
+                        <span>2</span>
+                    </div>
+
+                    <h3>Term 2</h3>
+
+                    <div class="term-information">
+
+                        <p>Reporting day for start of term</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                        <p>Half Term Break Begins</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                        <p>Closing Day</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                    </div>
+
+                </div>
+
+                <!-- TERM 3 -->
+                <div class="term-card">
+
+                    <div class="term-crest">
+                        <img src="images/logos/shefa-logo.png" alt="Shefa Academy">
+                    </div>
+
+                    <div class="term-number">
+                        <span>3</span>
+                    </div>
+
+                    <h3>Term 3</h3>
+
+                    <div class="term-information">
+
+                        <p>Reporting day for start of term</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                        <p>Half Term Break Begins</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                        <p>Closing Day</p>
+                        <strong>DATE TO BE ADDED</strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+    
+<div class="menu-overlay"></div>
+
+<!-- SIDE NAVIGATION -->
+<nav class="side-menu">
+
+  <!-- MENU HEADER -->
+  <div class="menu-header">
+    <span>MENU</span>
+
+    <button class="menu-close">
+      &times;
+    </button>
+  </div>
+
+  <!-- APPLY NOW BUTTON -->
+  <a href="#" class="apply-button">Apply Now</a>
+
+  <!-- NAVIGATION LINKS -->
+  <ul class="menu-links">
+
+    <li>
+      <a href="#" onclick="showHome(); return false;">Home</a>
+    </li>
+
+    <li class="has-submenu">
+      <button class="submenu-toggle">
+        About Shefa Academy
+        <span class="submenu-icon">+</span>
+      </button>
+
+      <ul class="submenu">
+        <li><a href="#" onclick="showAcademia(); return false;">Academia</a></li>
+       <li><a href="#" onclick="showFacilities(); return false;">Our Facilities</a></li>
+        <li><a href="#">Co-curricular Activities</a></li>
+        <li><a href="#">Prospectus</a></li>
+      </ul>
+    </li>
+
+    
+<li class="has-submenu">
+  <button class="submenu-toggle">
+    Our Schools
+    <span class="submenu-icon">+</span>
+  </button>
+
+  <ul class="submenu">
+    <li><a href="#" onclick="showOurSchools(); document.querySelector('.school-button[data-school=&quot;early-school&quot;]').click(); return false;">Early Years</a></li>
+    <li><a href="#" onclick="showOurSchools(); document.querySelector('.school-button[data-school=&quot;prep-school&quot;]').click(); return false;">Prep</a></li>
+    <li><a href="#" onclick="showOurSchools(); document.querySelector('.school-button[data-school=&quot;high-school&quot;]').click(); return false;">High School</a></li>
+  </ul>
+</li>
+
+
+    <li>
+      <a href="#" onclick="showTermDates(); return false;">Term Dates</a>
+    </li>
+
+    <li>
+      <a href="#">Fee Structure</a>
+    </li>
+
+    <li>
+      <a href="#">Contact Us</a>
+    </li>
+
+  </ul>
+
+  <!-- SOCIAL MEDIA -->
+  <div class="menu-socials">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">YouTube</a>
+  </div>
+
+</nav>
+
+<!-- ACADEMIA PAGE -->
+<div id="academiaPage" class="academia-page">
+
+    <!-- ACADEMIA HEADER -->
+    <header class="header academia-header">
+
+        <div class="logo">
+            <img
+                src="images/logos/shefa-logo.png"
+                alt="Shefa Academy Logo"
+            />
+
+            <div class="logo-text">
+                <span>SHEFA</span>
+                <small>ACADEMY</small>
+            </div>
+        </div>
+
+        <button class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- ACADEMIA BANNER -->
+<section class="academia-hero">
+    <div class="academia-overlay"></div>
+</section>
+<!-- ACADEMIA INTRODUCTION -->
+<section class="academia-intro">
+
+  <div class="academia-intro-container">
+
+    <div class="academia-intro-heading">
+      <h1>Academia</h1>
+    </div>
+
+    <div class="academia-intro-text">
+
+      <p>
+       At Shefa Academy, we believe that education is the foundation
+       for a successful and fulfilling future. We are committed to
+       providing an enriching learning environment where every
+       learner is encouraged to discover their abilities and reach
+       their full potential. 
+      </p>
+
+      <p>
+        Our approach to education focuses on nurturing intellectual
+        curiosity, developing essential skills and inspiring a genuine
+        love for learning. Through meaningful experiences, dedicated
+        eaching and a supportive environment, we aim to prepare our
+        students for the opportunities and challenges of tomorrow.
+      </p>
+
+      <p>
+         We are also among the many international schools in Kenya
+         that believe every learner deserves an education that
+         develops knowledge, character and the confidence to make
+        a positive contribution to the world.
+      </p>
+      
+    </div>
+    
+  </div>
+  
+</section>
+
+<!-- ACADEMIC INFORMATION -->
+<section class="academic-information">
+
+    <div class="academic-information-container">
+
+        <div class="academic-navigation">
+            
+
+            <ul>
+                <li>
+                  <button class="stage-button active" data-stage="early">
+                    Early Years
+                  </button>
+                </li>
+                <li>
+                  <button class="stage-button" data-stage="prep">
+                    Prep
+                  </button>
+                </li>
+                <li>
+                  <button class="stage-button" data-stage="high">
+                    High School
+                  </button>
+
+                </li>
+            </ul>
+        </div>
+
+       <div class="academic-content">
+
+    <!-- EARLY YEARS -->
+    <div class="stage-content active" id="early">
+        <h2>Early Years</h2>
+
+        <h3>Building Strong Foundations for a Lifetime of Learning</h3>
+
+    <p>
+        At Shefa Academy, we believe that every child's educational journey
+        begins with a foundation built on curiosity, confidence, discovery
+        and care. The early years are a special stage of development, when
+        children begin to understand the world around them, discover their
+        individual abilities and develop the skills that will shape their
+        future.
+    </p>
+
+    <p>
+        Our Early Years approach is centred on creating a welcoming and
+        supportive learning environment where every child is encouraged
+        to explore, ask questions, express themselves and learn at their
+        own pace. We recognise that children develop in different ways,
+        and we value the individual strengths, interests and personalities
+        that each learner brings into the classroom.
+    </p>
+
+    <h3>A Caring and Supportive Environment</h3>
+
+    <p>
+        We understand that starting school is an important milestone for
+        both children and their families. At Shefa Academy, we aim to make
+        this transition a positive experience by nurturing a sense of
+        belonging, security and confidence. Through encouragement,
+        patience and meaningful interaction, children are supported as
+        they become more comfortable expressing themselves, building
+        friendships and developing independence.
+    </p>
+
+    <h3>Learning Through Exploration and Discovery</h3>
+
+    <p>
+        Young children learn best when they are actively involved in the
+        learning process. Our approach encourages exploration, creativity,
+        play and practical experiences that make learning enjoyable and
+        meaningful. Through stories, conversations, creative activities,
+        problem-solving and guided discovery, learners begin developing
+        important foundations in language, communication, early
+        mathematics and understanding the world around them.
+    </p>
+
+    <h3>Developing the Whole Child</h3>
+
+    <p>
+        Education in the early years extends beyond academic development.
+        We place importance on helping children grow socially, emotionally,
+        physically and creatively. As they interact with others, share
+        experiences and take part in different activities, they begin to
+        develop cooperation, empathy, self-expression, resilience and
+        respect for those around them.
+    </p>
+
+    <h3>Recognising Every Child's Potential</h3>
+
+    <p>
+        Every child has their own pace of learning, unique interests and
+        individual potential. We believe in encouraging each learner
+        through positive guidance, appropriate challenges and
+        opportunities to build on what they already know. By celebrating
+        progress and encouraging curiosity, we help children develop
+        confidence in their abilities and enthusiasm for new experiences.
+    </p>
+
+    <h3>A Partnership with Families</h3>
+
+    <p>
+        We recognise that parents and families play an important role in
+        a child's development. A positive relationship between home and
+        school helps create consistency, trust and a stronger foundation
+        for learning. At Shefa Academy, we value the involvement of
+        families and believe that working together helps us better
+        understand, encourage and support every learner.
+    </p>
+
+    <p>
+        Choosing Shefa Academy for your child's Early Years education
+        means giving them the opportunity to begin their journey in an
+        environment where curiosity is encouraged, individuality is
+        valued and every milestone matters. We aim not only to prepare
+        children for the next stage of education, but also to nurture
+        confident, thoughtful and enthusiastic young learners who are
+        ready to embrace the possibilities ahead.
+    </p>
+    </div>
+
+    <!-- PREP -->
+    <div class="stage-content" id="prep">
+        <h2>Prep</h2>
+
+       <p>
+        At Shefa Academy, our Prep programme builds on the foundations
+        established during the Early Years, guiding learners into a
+        more structured and engaging stage of education. We encourage
+        curiosity, independent thinking and a growing sense of
+        responsibility as children develop their academic abilities.
+    </p>
+
+    <p>
+        Through meaningful lessons, classroom discussions and practical
+        learning experiences, students strengthen their skills in
+        literacy, numeracy, communication and problem-solving. We aim
+        to make learning engaging while encouraging learners to ask
+        questions, share ideas and approach new challenges with confidence.
+    </p>
+
+    <p>
+        Beyond academics, we nurture teamwork, creativity, respect and
+        self-discipline. Our goal is to prepare every learner for the
+        next stage of their education with a strong foundation,
+        positive values and enthusiasm for continued learning.
+    </p>
+    </div>
+
+    <!-- HIGH SCHOOL -->
+    <div class="stage-content" id="high">
+        <h2>High School</h2>
+
+        <p>
+            Our High School programme prepares learners for the next
+            stage of their academic and personal development. Through
+            focused learning, critical thinking and practical
+            experiences, students develop the knowledge, discipline
+            and confidence needed to pursue their future ambitions.
+        </p>
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+</div>
+
+<!-- OUR SCHOOLS PAGE -->
+<div id="ourSchoolsPage" class="our-schools-page">
+
+  <!-- OUR SCHOOLS HEADER -->
+  <header class="header academia-header schools-header" >
+
+    <div class="logo">
+      <img src="images/logos/shefa-logo.png" alt="shefa academy logo" />
+
+      <div class="logo-text">
+        <span>SHEFA</span>
+        <small>ACADEMY</small>
+      </div>
+    </div>
+    <button class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </header>
+  <!-- OUR SCHOOLS BANNER -->
+  <section class="our-schools-hero">
+    <div class="our-schools-overlay">
+    </div>
+
+  </section>
+   <!-- OUR SCHOOLS CONTENT -->
+   <section class="our-schools-content">
+
+    <div class="our-schools-container">
+
+      <div class="schools-navigation">
+        <h2 class="schools-main-heading">Our Schools</h2>
+        <ul>
+          <li>
+            <button
+    class="school-button active"
+    data-school="early-school"
+    data-banner="https://res.cloudinary.com/aas6mu2n/image/upload/v1796202812/pexels-mary-taylor-5896917.jpg">
+    Early Years
+</button>
+          </li>
+          <li>
+            <button
+            class="school-button"
+            data-school="prep-school"
+            data-banner="https://res.cloudinary.com/aas6mu2n/image/upload/v1796481928/pexels-katerina-holmes-5905608.jpg">
+             Prep
+           </button>
+          </li>
+            <li>
+            <button
+    class="school-button"
+    data-school="high-school"
+    data-banner="https://res.cloudinary.com/aas6mu2n/image/upload/v1796482546/Collaborative_Study_in_the_Library.png">
+    High School
+</button>
+            </li>
+        </ul> 
+        <div class="schools-divider"></div>
+
+        <button class="schools-apply-button">
+          Apply Now
+        </button>
+        <div class="schools-divider"></div>
+
+        <p class="schools-more-text">
+          Would you like to know more about the learning journey
+         at Shefa Academy?
+        </p>
+
+      </div>
+
+      <div class="school-details">
+
+        <div class="school-content active" id="early-school">
+          <span class="school-label">EARLY YEARS</span>
+          <h1>A Wholesome Education for Every Young Learner</h1>
+          <p>
+            Welcome to the Early Years at Shefa Academy.
+             Here, we nurture curiosity, encourage discovery
+             and provide a caring environment where every
+             child can begin their learning journey with
+             confidence.
+          </p>
+
+          <p>
+            The early years of a child's education are an important
+            foundation for future learning. At Shefa Academy, we
+            encourage children to explore, ask questions and develop
+            a genuine love for learning in a supportive environment.
+          </p>
+
+          <p>
+             We recognise that every child is unique. Our approach
+             encourages creativity, confidence, communication and
+             social development, helping each learner grow at their
+             own pace and discover their individual potential.
+          </p>
+        </div>
+
+        <div class="school-content" id="prep-school">
+          <span class="school-label">PREP SCHOOL</span>
+          <h1>Building Knowledge, Confidence and Character</h1>
+           <p>
+        At Shefa Academy, our Prep programme builds on the
+        foundations established during the Early Years,
+        guiding learners into a more structured and engaging
+        stage of education. We encourage curiosity,
+        independent thinking and a growing sense of
+        responsibility as children develop their academic abilities.
+    </p>
+
+    <p>
+        Through meaningful lessons, classroom discussions
+        and practical learning experiences, students
+        strengthen their skills in literacy, numeracy,
+        communication and problem-solving. We aim to make
+        learning engaging while encouraging learners to ask
+        questions, share ideas and approach new challenges
+        with confidence.
+    </p>
+
+    <p>
+        Beyond academics, we nurture teamwork, creativity,
+        respect and self-discipline. Our goal is to prepare
+        every learner for the next stage of their education
+        with a strong foundation, positive values and
+        enthusiasm for continued learning.
+    </p>
+
+   
+        
+      </div>
+
+       <div class="school-content" id="high-school">
+          <span class="school-label">HIGH SCHOOL</span>
+          <h1>Preparing Learners for a World of Possibilities</h1>
+           <p>
+        At Shefa Academy, our High School experience prepares
+        learners for the next stage of their academic and
+        personal development. We encourage independent
+        thinking, curiosity and a strong sense of responsibility
+        as students continue to develop their abilities.
+    </p>
+
+    <p>
+        Through focused lessons, meaningful discussions and
+        practical learning experiences, learners strengthen
+        their knowledge, communication and problem-solving
+        skills. We challenge them to think critically, explore
+        ideas and approach new opportunities with confidence.
+    </p>
+
+    <p>
+        We also place importance on character, leadership,
+        teamwork and self-discipline. Our aim is to help every
+        learner recognise their potential and develop the
+        confidence and determination to pursue their future
+        ambitions.
+    </p>
+
+    </div>
+       
+  </div>
+
+</div>
+
+ <div class="prep-extra">
+
+ <section class="prep-why-choose">
+
+     <div class="prep-why-choose-content">
+
+      <h2>
+        Why choose <br>
+        Shefa Academy prep?
+      </h2>
+
+      <p>
+        At Shefa Academy, we believe every learner deserves
+        an environment where knowledge, confidence and
+        character can flourish. Our Prep programme builds
+        strong academic foundations while encouraging
+        curiosity, independent thinking and a love for learning.
+      </p>
+
+      <p>
+         Through meaningful learning experiences, we nurture
+         responsible, creative and confident learners who are
+         prepared to take on new challenges.
+      </p>
+
+      <a href="#" class="why-choose-button">ADMISSIONS</a>
+      
+     </div> 
+
+     <div class="prep-why-choose-image">
+      <img src="images/students/student-playing-football-prep.jpg" alt="Shefa Academy Prep student">
+      </div>
+      
+        </section>
+
+</div>
+
+<div class="high-school-extra">
+
+  <section class="high-school-why-choose">
+
+  <div class="high-school-why-choose-content">
+
+    <h2>
+      Why Choose<br>
+      Shefa Academy High School
+    </h2>
+
+    <p>
+        At Shefa Academy, we believe every learner deserves
+        an education that prepares them for a world of
+        opportunities. Our High School programme encourages
+        academic excellence, independent thinking and
+        personal growth.
+    </p>
+
+    <p>
+        Through meaningful learning experiences, we nurture
+        confident, responsible and capable individuals who
+        are ready to pursue their ambitions and make a
+        positive contribution to the world.
+    </p>
+
+    <a href="#" class="why-choose-button">ADMISSIONS</a>
+    
+  </div>  
+
+  <div class="high-school-why-choose-image">
+    <img src="images/students/student-card-3-high-school.jpg" alt="Shefa Academy High School students" />
+    
+  </div>
+    
+  </section>
+  
+</div>
+
+<div class="high-school-curriculum-extra">
+
+  <section class="high-school-curriculum">
+
+    <div class="curriculum-heading">
+      <h2>High School Curriculum</h2>
+
+      <p>
+        At Shefa Academy, our High School curriculum is designed
+        to challenge students academically while developing the
+        knowledge, skills and confidence they need to succeed.
+      </p>
+
+      <p>
+        Through a broad and balanced learning experience, students
+        are encouraged to think critically, explore new ideas and
+        take responsibility for their own learning as they prepare
+        for the opportunities ahead.
+      </p>
+      
+        </div>
+
+    <div class="curriculum-years">
+      <div class="curriculum-years-text">
+        <h2>Years Forms 1–3</h2>
+
+        <p>
+          In Forms 1–3, students build a strong foundation through
+  the Cambridge curriculum, developing their understanding
+  across different areas of learning. They are encouraged
+  to ask questions, explore new ideas and develop the
+  confidence to approach learning with curiosity.
+        </p>
+
+        <p>
+           At this stage, emphasis is placed on strengthening
+  essential academic skills, including communication,
+  critical thinking, problem-solving and independent
+  learning. Students are supported as they discover
+  their strengths and develop positive learning habits.
+        </p>
+      </div>
+
+      <div class="curriculum-years-image">
+        <img src="images/students/student-picture-high-school.jpg" alt="Shefa Academy High School students" />
+      </div>
+
+    </div>
+
+
+   
+<div class="curriculum-senior-years">
+
+  <div class="curriculum-senior-years-image">
+    <img src="images/students/student-picture-high-school 1.2.jpg"
+         alt="Shefa Academy High School students learning" />
+  </div>
+
+  <div class="curriculum-senior-years-text">
+
+    <h2>Forms 4 &amp; 5</h2>
+
+    <p>
+      In Forms 4–5, students continue their Cambridge-based
+      education with a greater focus on developing subject
+      knowledge, applying what they have learned and taking
+      greater responsibility for their academic progress.
+    </p>
+
+    <p>
+      Students are encouraged to think critically, work
+      independently and approach more challenging learning
+      experiences with confidence. Through continued guidance
+      and support, they strengthen the skills needed for
+      further study.
+    </p>
+
+    <p>
+      Our aim is to help every student recognise their
+      potential, make informed decisions about their future
+      and leave Shefa Academy prepared for the opportunities
+      ahead.
+    </p>
+
+  </div>
+
+  </div>
+
+  </section>
+
+</div> <!-- CLOSES high-school-curriculum-extra -->
+
+<div class="early-years-extra">
+        <!-- EARLY YEARS IMAGE GALLERY -->
+
+       <section class="school-gallery">
+
+        <div class="gallery-image">
+          <img src="images/students/student-picture-early-years.jpg" alt="student playing in a room" />
+        </div>
+
+        <div class="gallery-image">
+          <img src="images/students/student-picture-early-years 1.2.jpg" alt="student playing football" />
+        </div>
+
+        <div class="gallery-image">
+          <img src="images/students/student-picture-early-years 1.3.jpg" alt="students playing in a room" />
+        </div>
+
+        <div class="gallery-image">
+          <img src="images/students/student-picture-early-years 1.4.jpg" alt="students playing outside" />
+        </div>
+
+       </section>
+       
+       
+       <!-- WHY CHOOSE SHEFA EARLY YEARS -->
+
+       <section class="why-choose-section">
+
+        <div class="why-choose-content">
+
+          <h2>
+            Why Choose<br>
+            Shefa Academy Early Years?
+          </h2>
+
+         <p>
+          At Shefa Academy, we believe every child deserves a
+          nurturing environment where curiosity, creativity and
+          confidence can grow. Our Early Years programme encourages
+          children to explore, discover and develop a love for
+          learning through meaningful experiences and guided play.
+        </p>
+
+        <p>
+          We provide a welcoming community where every child is
+          valued, supported and encouraged to reach their potential.
+        </p>
+        
+       <a href="#" class="why-choose-button">ADMISSIONS</a>
+          
+        </div>
+
+        <div class="why-choose-image">
+          <img src="images/students/student-picture-early-years 1.5.jpg" alt="Shefa Academy Early Years student" />
+          
+        </div>
+        
+      </section>
+      
+
+       <!-- AT A GLANCE -->
+
+       <section class="at-a-glance">
+
+        <div class="glance-container">
+
+           <h2 class="glance-heading">AT A GLANCE</h2>
+
+           <div class="glance-grid">
+
+            <div class="glance-item">
+              <div class="glance-icon">✦</div>
+              <h3>Cambridge</h3>
+              <p>An internationally recognised approach to learning</p>
+            </div>
+
+            <div class="glance-item">
+              <div class="glance-icon">▦</div>
+              <h3>3</h3>
+              <p>Learning stages from Early Years to High School</p>
+            </div>
+
+            <div class="glance-item">
+              <div class="glance-icon">♡</div>
+              <h3>Early Years</h3>
+              <p>Building strong foundations for lifelong learning</p>
+            </div>
+
+           <div class="glance-item">
+               <div class="glance-icon">✎</div>
+               <h3>Prep</h3>
+               <p>Developing knowledge, confidence and character</p>
+             </div> 
+
+            <div class="glance-item">
+               <div class="glance-icon">◇</div>
+               <h3>High School</h3>
+               <p>Preparing learners for future opportunities</p>
+             </div>
+
+           <div class="glance-item">
+               <div class="glance-icon">☆</div>
+               <h3>Beyond Academics</h3>
+               <p>Encouraging creativity, teamwork and personal growth</p>
+             </div>    
+            
+           </div>
+          
+        </div>
+        
+       </section>
+       </div>
+
+       </div>
+!-- OUR FACILITIES PAGE START -->
+
+<section id="facilitiesPage" class="facilities-page" style="display: none;">
+
+    <!-- HERO -->
+<section class="facilities-hero">
+
+    <!-- SHEFA HEADER -->
+    <header class="header facilities-header">
+
+        <div class="logo">
+            <img src="images/logos/shefa-logo.png" alt="Shefa Academy Logo">
+
+            <div class="logo-text">
+                <span>SHEFA</span>
+                <small>ACADEMY</small>
+            </div>
+        </div>
+
+        <button class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+</section>
+
+    <!-- OVERLAPPING INTRODUCTION PANEL -->
+    <div class="facilities-intro-wrap">
+        <div class="facilities-intro-panel">
+            <div class="facilities-intro-title">
+                <span>DISCOVER SHEFA</span>
+                <h2>Spaces That Support Every Learner</h2>
+            </div>
+
+            <div class="facilities-intro-description">
+                <p>
+                    At Shefa Academy, our learning environment is designed
+                    to support curiosity, confidence and personal growth.
+                    Across our campuses, we aim to provide welcoming spaces
+                    where learners can develop academically, socially and
+                    creatively.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    
+<!-- MAIN FACILITIES CONTENT -->
+
+<div class="facilities-editorial">
+
+    <!-- CAMPUS OVERVIEW -->
+    <div class="facilities-row">
+        <div class="facilities-row-heading">
+            <h2>Our Campus</h2>
+        </div>
+
+        <div class="facilities-row-content">
+            <h3>A Welcoming Environment for Learning and Growth</h3>
+
+            <p>
+                At Shefa Academy, we believe that the environment in which
+                learners grow and learn plays an important role in their
+                academic development, confidence and wellbeing.
+            </p>
+
+            <p>
+                Our campus brings together learning spaces and facilities
+                intended to support learners throughout their educational
+                journey.
+            </p>
+
+            <p>
+                We aim to create an environment where learners feel
+                encouraged to explore, participate, develop their abilities
+                and discover their potential.
+            </p>
+
+            <div class="facilities-gallery">
+                <img src="images/hero/hero-slide-4.jpg"
+                     alt="Shefa Academy campus">
+
+                <img src="images/hero/hero-slide-3.jpg"
+                     alt="Learning at Shefa Academy">
+
+                <img src="images/hero/hero-slide-2.jpg"
+                     alt="Student studying">
+            </div>
+        </div>
+    </div>
+
+    <!-- LEARNING SPACES -->
+    <div class="facilities-row">
+        <div class="facilities-row-heading">
+            <h2>Learning Spaces</h2>
+        </div>
+
+        <div class="facilities-row-content">
+            <h3>Spaces That Encourage Participation and Discovery</h3>
+
+            <p>
+                Our classrooms provide the setting for everyday teaching
+                and learning. We value spaces that encourage participation,
+                interaction and engagement while supporting the different
+                needs of our learners.
+            </p>
+
+            <p>
+                Through a supportive classroom environment, learners are
+                encouraged to ask questions, share ideas and develop
+                confidence in their abilities.
+            </p>
+        </div>
+    </div>
+
+    <!-- ICT AND DIGITAL LEARNING -->
+    <div class="facilities-row">
+        <div class="facilities-row-heading">
+            <h2>ICT &amp; Digital Learning</h2>
+        </div>
+
+        <div class="facilities-row-content">
+            <h3>Building Confidence in a Digital World</h3>
+
+            <p>
+                Technology forms an important part of modern education.
+                Computer learning provides opportunities for learners
+                to develop digital awareness, explore new ideas and
+                build confidence using technology.
+            </p>
+        </div>
+    </div>
+
+    <!-- OUTDOOR AND CO-CURRICULAR SPACES -->
+    <div class="facilities-row">
+        <div class="facilities-row-heading">
+            <h2>Beyond the Classroom</h2>
+        </div>
+
+        <div class="facilities-row-content">
+            <h3>Supporting the Development of the Whole Child</h3>
+
+            <p>
+                Learning extends beyond classroom lessons. Opportunities
+                for creative expression, physical activity and interaction
+                help learners develop interests, discover talents and
+                build important life skills.
+            </p>
+
+            <p>
+                We believe that a balanced educational experience should
+                encourage curiosity, teamwork, creativity and personal growth.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+    <!-- DARK CLOSING SECTION -->
+    <div class="facilities-closing">
+        <p>THE SHEFA EXPERIENCE</p>
+        <h2>Creating an Environment Where Every Learner Can Grow</h2>
+    </div>
+
+</section>
+
+<!-- OUR FACILITIES PAGE END -->
+<footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>SHEFA ACADEMY</h3>
+          <p>
+            Inspiring young minds, nurturing talents and shaping tomorrow's
+            leaders.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>QUICK LINKS</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Learning Stages</a></li>
+            <li><a href="#">Co-Curricular Activities</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>CONTACT US</h3>
+          <p>Get in touch with Shefa Academy.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>©2026 Shefa Academy. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+<script src="script.js"></script>
+  </body>
+</html>
