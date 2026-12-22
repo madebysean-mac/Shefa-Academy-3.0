@@ -1,4 +1,3 @@
-
 const images = [
     "images/hero/hero-slide-1.jpg",
     "images/hero/hero-slide-2.jpg",
@@ -11,7 +10,6 @@ const images = [
     "images/hero/hero-slide-9.jpg",
     "images/hero/hero-slide-10.jpg"
 ];
-
 const preloadedImages = images.map(function(imageUrl) {
     return new Promise(function(resolve) {
         const image = new Image();
