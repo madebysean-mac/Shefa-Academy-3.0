@@ -142,6 +142,12 @@ function hideAllPages() {
     document.getElementById("ourSchoolsPage").style.display = "none";
     document.getElementById("termDatesPage").style.display = "none";
     document.getElementById("facilitiesPage").style.display = "none";
+
+    const applyPage = document.getElementById("applyOnlinePage");
+
+    if (applyPage) {
+        applyPage.style.display = "none";
+    }
 }
 
 function showHome() {
@@ -179,6 +185,14 @@ function showTermDates() {
 function showFacilities() {
     hideAllPages();
     document.getElementById("facilitiesPage").style.display = "block";
+
+    closeMenu();
+    window.scrollTo(0, 0);
+}
+
+function showApplyOnline() {
+    hideAllPages();
+    document.getElementById("applyOnlinePage").style.display = "block";
 
     closeMenu();
     window.scrollTo(0, 0);
@@ -339,5 +353,10 @@ function openSchoolFromURL() {
         }
     }
 }
+// CLEAR SCHOOL HASH WHEN WEBSITE LOADS
+if (window.location.hash === "#prep" ||
+    window.location.hash === "#early-years" ||
+    window.location.hash === "#high-school") {
+    history.replaceState(null, "", window.location.pathname);
+}
 
-openSchoolFromURL();
