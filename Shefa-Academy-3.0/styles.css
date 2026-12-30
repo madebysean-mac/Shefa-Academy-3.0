@@ -984,6 +984,7 @@ cursor: pointer;
   color: #ffffff;
   font-family: "Montserrat", sans-serif;
   padding: 65px 8% 20px;
+  border-top: 1px solid #444444;
 }
 .footer-content {
   display: grid;
@@ -2507,5 +2508,276 @@ cursor: pointer;
     .academia-intro-text p {
         font-size: 12px;
     }
+
+}
+/* =====================================
+   HOMEPAGE - MOBILE RESPONSIVENESS
+===================================== */
+@media (max-width: 768px) {
+   /* HERO SECTION */
+   #homepage .hero {
+    height: 100svh;
+    min-height: 620px;
+   }
+   /* HEADER */
+  #homepage .header {
+   width: 90%;
+   padding: 20px 0; 
+  } 
+  #homepage .logo {
+    transform: none;
+    gap: 0;
+  }
+   #homepage .logo img {
+   width: 65px;
+   height: 65px;
+   min-width: 65px;
+   margin-right: -12px; 
+   }
+   #homepage .logo-text span {
+    font-size: 23px;
+   }
+   #homepage .logo-text small {
+    font-size: 9px;
+    letter-spacing: 4px;
+   }
+  
+      /* MENU BUTTON */
+     #homepage .menu-toggle {
+      flex-shrink: 0;
+     }
+     
+       /* HERO CONTENT */
+       #homepage .hero-content {
+        left: 7%;
+        width: 86%;
+        bottom: 13p%;
+       }
+       #homepage .hero-content h1 {
+        font-size: clamp(29px, 7vw, 38px);
+        line-height: 1.2;
+       }
+       #homePage .hero-content h2 {
+        font-size: 17px;
+        line-height: 1.5;
+       }
+       #homepage .hero-line {
+        margin-bottom: 22px;
+       }
+       #homepage .about-button {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        align-self: flex-start;
+        margin-top: 25px;
+        padding: 14px 24px;
+       }
+       #homepage .slideshow-arrows {
+        display: none;
+       }
+
+        /* ABOUT SECTION */
+        #homepage .about-container {
+         flex-direction: column;
+         min-height: auto; 
+        }
+        #homepage .about-content {
+          width: 100%;
+          padding: 55px 7% 35px;
+        }
+         #homepage .about-content h2 {
+         font-size: 29px; 
+         }
+          #homepage .about-subtitle {
+            font-size: 18px;
+          }
+           #homepage .about-content p {
+            font-size: 14px;
+            line-height: 1.8;
+           }
+            #homepage .about-link {
+              font-size: 20px;
+              margin-top: 30px;
+            }
+            #homepage .about-image {
+            width: 100%;
+            height: 320px;
+            min-height: 0;  
+            }
+
+             /* HIDE THE THREE LEARNING CARDS */
+              #homePage .learning-stages-container {
+                display: none;
+              }
+              #homePage .learning-stages {
+                padding: 0;
+              }
+              
+                /* QUOTE SECTION */
+                #homePage .quote-section {
+                  height: 75vh;
+                  min-height: 550px;
+                }
+                #homePage .quote-photo {
+                  background-attachment: scroll;
+
+                }
+                #homePage .quote-content {
+                  width: 88%;
+                  top: 50%;
+                }
+                #homePage .quote-mark {
+                  font-size: 65px;
+                  margin-bottom: 18px;
+                }
+                #homePage .quote-content p {
+                 font-size: 16px;
+                 line-height: 1.7; 
+                }
+                #homePage .quote-content h3 {
+                 font-size: 15px; 
+                }
+                #homePage .quote-content span {
+                  font-size: 11px;
+                }
+
+               /* ACTIVITIES SECTION */
+               #homepage .activities-section {
+                grid-template-columns: 1fr;
+                width: 90%;
+                min-height: auto;
+                margin: 55px auto 35px;
+               }  
+               #homepage .activities-content {
+                padding: 45px 8%;
+               }
+                #homepage .activities-content h3 {
+                font-size: 27px;
+                }
+               #homepage .activities-content p {
+                font-size: 13px;
+               }
+                #homepage .activities-link {
+                margin-top: 20px;
+                }
+                #homepage .activities-image {
+                  min-height: 300px;
+                }
+                #homepage .activities-image img {
+                  min-height: 300px;
+                  height: 300px;
+                }
+
+                /* LEARNING BEYOND */
+                #homepage .learning-beyond {
+                  padding: 55px 5% 35px;
+                }
+                #homepage .learning-beyond-heading {
+                  font-size: 29px;
+                }
+                 #homepage .learning-beyond-heading p {
+                  font-size: 13px;
+                }
+                #homepage .experience-panels {
+                  grid-template: 1fr;
+                  min-height: auto;
+                }
+               #homepage .experience-card {
+                min-height: 420px;
+               } 
+               #homepage .experience-text {
+                padding: 30px;
+                transform: none;
+               }
+               #homepage .experience-text h3 {
+                font-size: 24px;
+               }
+               #homepage .experience-text p {
+                font-size: 13px;
+               }
+
+               
+/* FIX: ACTIVITIES SECTION ON MOBILE */
+
+#homePage .activities-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 90%;
+    min-height: auto;
+    margin: 55px auto 35px;
+}
+
+#homePage .activities-content {
+    width: 100%;
+    padding: 40px 25px;
+    overflow: visible;
+}
+
+#homePage .activities-content h2 {
+    font-size: 27px;
+}
+
+#homePage .activities-content p {
+    font-size: 14px;
+}
+
+#homePage .activities-image {
+    width: 100%;
+    min-height: 300px;
+    height: 300px;
+}
+
+#homePage .activities-image img {
+    width: 100%;
+    height: 300px;
+    min-height: 300px;
+    object-fit: cover;
+}
+
+/* FIX: LEARNING BEYOND ON MOBILE */
+
+#homePage .learning-beyond {
+    padding: 50px 5% 35px;
+}
+
+#homePage .learning-beyond-heading {
+    margin-bottom: 35px;
+}
+
+#homePage .learning-beyond-heading h2 {
+    font-size: 29px;
+    line-height: 1.3;
+}
+
+#homePage .learning-beyond-heading p {
+    font-size: 13px;
+}
+
+#homePage .experience-panels {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    min-height: auto;
+}
+
+#homePage .experience-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 420px;
+}
+
+#homePage .experience-text {
+    width: 100%;
+    padding: 30px 25px;
+    transform: none;
+}
+
+#homePage .experience-text h3 {
+    font-size: 24px;
+}
+
+#homePage .experience-text p {
+    font-size: 14px;
+}
 
 }
